@@ -1,0 +1,136 @@
+Java 27.0.1.1 (OpenJDK 64-Bit Server VM, 27.0.1.1+4-1-26.10.1-Ubuntu)
+
+=== 1 Einstieg ===
+Szenario geladen: Einstiegskarte (M3) (einstieg-m3), Tick 0, 06:00:00
+  Bild s16_1_start.png
+  Einzelschritt (Punkt-Taste/„Schritt“): Tick 0 → 1, Uhr 06:00:00 → 06:00:01, 10 Subschritte
+  Einzelschritt (Punkt-Taste/„Schritt“): Tick 1 → 2, Uhr 06:00:01 → 06:00:02, 10 Subschritte
+  Einzelschritt (Punkt-Taste/„Schritt“): Tick 2 → 3, Uhr 06:00:02 → 06:00:03, 10 Subschritte
+  V1: fest vorgegebene Route [W-K, K-O] → Ziel Ziel Ost
+  V2: berechnete Route [S-K, K-N] → Ziel Ziel Nord
+  Bild s16_1_einzelschritt.png
+  Bild s16_1_unterwegs.png
+  V2 erreicht Ziel Nord bei Tick 31 (06:00:31)
+  V1 erreicht Ziel Ost bei Tick 38 (06:00:38)
+    [0 · 06:00:00] V1 (Pkw) fährt ab: Ziel West → Ziel Ost [feste Strecke]
+    [0 · 06:00:00] V2 (Pkw) fährt ab: Ziel Süd → Ziel Nord [berechnet]
+    [30 · 06:00:30] V2 angekommen: Ziel Nord nach 0:31 (davon 0 s verkehrsbedingt gewartet)
+    [37 · 06:00:37] V1 angekommen: Ziel Ost nach 0:38 (davon 0 s verkehrsbedingt gewartet)
+
+=== 2 Stadtverkehr ===
+Szenario geladen: Referenzstadt – Bus, Straßenbahn, Rad- und Fußverkehr (S12) (referenzstadt-linien), Tick 0, 07:00:00
+  Pkw: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  Lkw: [16, 17, 18]
+  Motorrad: [19, 20]
+  Linienbus: [21, 22]
+  Straßenbahn: [23]
+  Fahrrad: [24, 25, 26]
+  Polizeiwagen: [27]
+  Feuerwehrfahrzeug: [28]
+  Rettungswagen: [29]
+  Abschleppfahrzeug: [30]
+  V21 (Linienbus) Tick 145: Fahrgastwechsel an Zentrum: 0 aus, 4 ein (16 s) – Abfahrt frühestens 07:02:38 | Buslinie 1 (Ring Südplatz) · 4/60 Fahrgäste · Fahrt 1/1, Abfahrt ±0 s · nächster Halt Zentrum (Soll-Ankunft 07:01:45)
+  Bild s16_2_haltestelle.png
+  Tick 229: V8 (Pkw) wartet: Kreuzung A4: V17 fährt links von RW-A4; V17 (Lkw, 12.0 m) Front auf A4-C2-0 bei 3.6 m
+  Bild s16_2_raeumen.png
+  Tick 230: V8 wartet weiter; V17 Front auf A4-C2-0 bei 9.3 m
+  Tick 231: V8 nicht mehr durch V17 blockiert (fährt); V17 Front auf A4-C2-0 bei 15.8 m
+  Tick 280: V17 Zebrastreifen Zebrastreifen Markt: Person will queren (Vorrang); wartende Personen 0
+  Bild s16_2_zebra_wartet.png
+  Tick 283: V17 Zebrastreifen Zebrastreifen Markt: 1 Person(en) queren
+  Bild s16_2_zebra_quert.png
+  Typ Pkw: V1 bei Tick 283 auf W1-B1-0
+  Typ Lkw: V16 bei Tick 283 auf C1-Z-0
+  Typ Fahrrad: V24 bei Tick 283 auf A2-A3-0
+  Typ Straßenbahn: V23 bei Tick 311 auf GO-GW-0
+  Typ Linienbus: V21 bei Tick 315 auf C2-Z-0
+  Typ Motorrad: V20 bei Tick 583 auf G1-RN-0
+
+=== 3 Störung und Rettung ===
+Szenario geladen: Referenzstadt – Einsätze mit Ampelpriorität (S11) (referenzstadt-einsatz), Tick 0, 08:00:00
+  Bild s16_3_alarm.png
+    [132 · 08:02:12] E1 Unfall (Szenario, schwer): V21 auf A3-A4-0 bei 97 m – Fahrt unterbrochen, Aufgaben: Polizei, Feuerwehr, Rettungswagen, Abschleppdienst
+    [133 · 08:02:13] E1 Unfall (Szenario, schwer): Sperrfläche eingerichtet – A3-A4-0 gesperrt 76–118 m; A3-A4-1 gesperrt 76–118 m; Aufgaben Absichern Polizei noch nicht vor Ort, Bergen wartet auf Absichern, Versorgen wartet auf Absichern, Räumen wartet auf Bergen und Versorgen
+    [133 · 08:02:13] Alarmierung E1: E1 Unfall (Szenario, schwer) – benötigt Polizei, Feuerwehr, Rettungswagen, Abschleppdienst
+    [134 · 08:02:14] V14: Umleitung wegen Sperrung auf A3-A4 (E1 Unfall (Szenario, schwer)) – alter Weg gesperrt, neu 134 s → Umleitung ohne Ersparnisschwelle; ab A2: B1-A2 → A2-A3 → A3-B2 → B2-B3 → B3-A4 → A4-RW → RW-RS → RS-RO → RO-RN → RN-G1
+    [134 · 08:02:14] V25: Umleitung wegen Sperrung auf A3-A4 (E1 Unfall (Szenario, schwer)) – alter Weg gesperrt, neu 217 s → Umleitung ohne Ersparnisschwelle; ab A2: B1-A2 → A2-A3 → A3-B2 → B2-B3 → B3-A4 → A4-RW → RW-RS → RS-RO → RO-RN → RN-G1
+    [134 · 08:02:14] E1: Zuteilung Polizei V27 (geschätzte Anfahrt 61 s, 1 Kandidat)
+    [134 · 08:02:14] E1: Zuteilung Feuerwehr V28 (geschätzte Anfahrt 120 s, 1 Kandidat)
+    [134 · 08:02:14] E1: Zuteilung Rettungswagen V29 (geschätzte Anfahrt 61 s, 1 Kandidat)
+    [134 · 08:02:14] E1: Zuteilung Abschleppdienst V30 (geschätzte Anfahrt 120 s, 1 Kandidat)
+    [134 · 08:02:14] V27 (Polizeiwagen) rückt zu E1 aus: H1-B3 → B3-B2 → B2-A3 → A3-A4 – Blaulicht und Martinshorn
+    [134 · 08:02:14] V28 (Feuerwehrfahrzeug) rückt zu E1 aus: S1-RS → RS-RO → RO-RN → RN-RW → RW-A4 → A4-B3 → B3-B2 → B2-A3 → A3-A4 – Blaulicht und Martinshorn
+  Typ Polizeiwagen: V27 bei Tick 136 auf H1-B3-0
+  Typ Feuerwehrfahrzeug: V28 bei Tick 136 auf S1-RS-0
+  Typ Rettungswagen: V29 bei Tick 140 auf H1-B3-0
+  Typ Abschleppfahrzeug: V30 bei Tick 140 auf S1-RS-0
+  Bild s16_3_platzmachen.png
+  Bild s16_3_freigabe.png
+    [137 · 08:02:17] V29 (Rettungswagen) rückt zu E1 aus: H1-B3 → B3-B2 → B2-B1 → B1-A2 → A2-A3 → A3-A4 – Blaulicht und Martinshorn
+    [138 · 08:02:18] V30 (Abschleppfahrzeug) rückt zu E1 aus: S1-RS → RS-RO → RO-RN → RN-RW → RW-A4 → A4-A3 → A3-B2 → B2-B1 → B1-A2 → A2-A3 → A3-A4 – Blaulicht und Martinshorn
+    [180 · 08:03:00] Einsatzanforderung an A3: V27 (Polizeiwagen, E1) für Nebenrichtung vorgemerkt
+    [191 · 08:03:11] Einsatzanforderung an A4: V28 (Feuerwehrfahrzeug, E1) für Hauptrichtung vorgemerkt
+    [199 · 08:03:19] Einsatzanforderung an A4: V30 (Abschleppfahrzeug, E1) für Hauptrichtung vorgemerkt
+    [200 · 08:03:20] E1: Polizei V27 am Anfahrtspunkt nach 68 s
+    [228 · 08:03:48] Einsatzanforderung an A3: V30 (Abschleppfahrzeug, E1) für Hauptrichtung vorgemerkt
+    [229 · 08:03:49] Einsatzanforderung an A3: V29 (Rettungswagen, E1) für Hauptrichtung vorgemerkt
+    [234 · 08:03:54] V5 macht Platz für V28 (am rechten Rand; erkannt über Martinshorn, 212 m)
+    [242 · 08:04:02] E1: Rettungswagen V29 am Anfahrtspunkt nach 110 s
+    [258 · 08:04:18] V12 macht Platz für V30 (am rechten Rand; erkannt über Martinshorn, 212 m)
+    [270 · 08:04:30] V6 macht Platz für V30 (am rechten Rand; erkannt über Martinshorn, 118 m)
+    [301 · 08:05:01] E1: Feuerwehr V28 am Anfahrtspunkt nach 169 s – Anfahrt behindert, letzte Meter zu Fuß
+    [317 · 08:05:17] Einsatzanforderung an A3: V30 (Abschleppfahrzeug, E1) für Hauptrichtung vorgemerkt
+    [330 · 08:05:30] E1: Abschleppdienst V30 am Anfahrtspunkt nach 198 s
+    [482 · 08:08:02] E1 Unfall (Szenario, schwer) freigegeben bei t = 482 s nach Absichern 201–246 ✓, Bergen 302–422 ✓, Versorgen 246–336 ✓, Räumen 422–482 ✓; V21 aufgeladen
+Szenario geladen: Einsatzstrecke – schwerer Unfall, Rettungsgasse, Aufgabenplan (S11) (einsatzstrecke-s11), Tick 0, 10:00:00
+  Bild s16_3_rettungsgasse.png
+    [85 · 10:01:25] V9 macht Platz für V23 (Rettungsgasse, rückt nach rechts; erkannt über Martinshorn, 294 m)
+    [86 · 10:01:26] V8 macht Platz für V23 (Rettungsgasse, rückt nach rechts; erkannt über Martinshorn, 300 m)
+    [87 · 10:01:27] V6 macht Platz für V23 (Rettungsgasse, rückt nach rechts; erkannt über Martinshorn, 293 m)
+    [88 · 10:01:28] V4, V5, V7 machen Platz für V23 (Rettungsgasse, rückt nach links; erkannt über Martinshorn, 294 m)
+    [89 · 10:01:29] V2, V3 machen Platz für V23 (Rettungsgasse, rückt nach links; erkannt über Martinshorn, 286 m)
+
+=== 4 Editor und Speicherung ===
+Szenario geladen: Referenzstadt – Bus, Straßenbahn, Rad- und Fußverkehr (S12) (referenzstadt-linien), Tick 0, 07:00:00
+  pausiert bei Tick 700 (07:11:40), Karte Rev. 1
+  Entwurf „C2-Z löschen“: [Straßen: C2-Z, Linien (werden mit entfernt): 1, Haltestellen (werden mit entfernt): h-markt, h-zentrum, h-suedost]
+  Vorschau (Inhalt des Bestätigungsdialogs):
+    Revision 1 → 2
+    Karte:
+      • Straßen (gerichtet): +0 / −1 (C2-Z)
+      • Knoten: +0 / −0 · Spuren entfallen: 1
+    Fahrzeuge mit neuer Route:
+      • V22 (nach Busbahnhof Südplatz): neue Route A3-A4 → A4-B3 → B3-B2 → B2-A3 → A3-C1
+    Linien:
+      • Buslinie 1 entfällt: offene Fahrten werden unbedient, V21, V22 fahren zum Endpunkt und bleiben dort
+  neue Route laut Vorschau V22: [A3-A4, A4-B3, B3-B2, B2-A3, A3-C1]
+  übernommen: Karte Rev. 2
+  betroffene Route V22: vorher [A3-A4, A4-C2, C2-Z, Z-C1] → jetzt [A3-A4, A4-B3, B3-B2, B2-A3, A3-C1]
+  Bild s16_4_editor.png
+  Speichern bei Tick 703: Stand bei Tick 703 gespeichert; die Datei wurde gelesen, nachgerechnet und stimmt mit dem Lauf überein.  Datei: <Ausgabeordner>/stand-vorfuehrung.json (256 KiB)
+  Bild s16_4_gespeichert.png
+  ununterbrochen bis Tick 823, letzte Prüfsumme 823:f3560fb30e139846
+  geladen in frischen Zustand: Tick 703, Karte Rev. 2
+  Bild s16_4_geladen.png
+  Vergleich der folgenden 120 s: 120 von 120 Tick-Prüfsummen identisch (SHA-256 des vollständigen Abbilds)
+  fehlerhafte Kopie (halbe Datei): Stand öffnen fehlgeschlagen – Syntaxfehler in stand-kaputt.json: Zeile 3665, Spalte 40: Zeichenkette ab Zeile 3665, Spalte 19  nicht beendet  Der aktive Lauf ist unverändert.
+  Bild s16_4_fehlerhafte_kopie.png
+  aktiver Lauf danach: Tick 823 (vorher 823), Prüfsumme unverändert
+
+=== 5 Vergleich und Übergabe ===
+  Befehl: java -cp build/main de.verkehrssimulation.app.Main --compare hauptachse --seeds 42 --save-result paar-hauptachse-42.json → Status 0
+      Durchschnittliche Wartezeit je Fahrt                 | 42: 9,40 → 2,54 (-6,86) | Mittel -6,86 s, Spanne -6,86 … -6,86
+      Durchschnittliche Fahrzeit                           | 42: 109,22 → 99,85 (-9,37) | Mittel -9,37 s, Spanne -9,37 … -9,37
+    Vergleich gespeichert: paar-hauptachse-42.json (858 KiB)
+  Bild s16_5_vergleich.png
+
+Typentafel: 10 von 10 Typen im laufenden Programm aufgenommen → s16_2_typen.png
+
+=== S16: Fehlverhalten, Sandbox-Profil, Laufeinstellungen ===
+Szenario geladen: Fehlerszenario – zu schnell und Rotlichtverstoß (S16) (fehlverhalten-s16), Tick 0, 10:00:00
+  Auswahl V26: Fehlverhalten: zu schnell (Straßenlimit × 1,2), 48.0 km/h auf B1-B2
+  Tick 160: zu schnell 4, Rot missachtet 1 (Absichten 1); Sandbox-Profil „Fehlverhalten: missachtet Rot“
+  Bild s16_fehlverhalten.png
+  Dialog: Laufeinstellungen – Fehlerszenario – zu schnell und Rotlichtverstoß (S16) (startet pausiert neu)
+  Bild s16_laufeinstellungen.png
+ENDE

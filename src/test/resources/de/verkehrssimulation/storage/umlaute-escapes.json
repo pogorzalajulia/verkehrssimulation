@@ -1,0 +1,23 @@
+{
+  "kind": "map",
+  "schemaVersion": 1,
+  "id": "umlaut-test",
+  "name": "Größenweg \"Süd\" – Prüfkarte",
+  "revision": 3,
+  "junctions": [
+    {"id": "A", "name": "Ölmühle\tWest", "xM": 0, "yM": 0, "control": "NONE"},
+    {"id": "B", "name": "Straße\\Platz äöüß", "xM": 80.5, "yM": -0.0}
+  ],
+  "edges": [
+    {"id": "AB", "kind": "ROAD", "roadClass": "COLLECTOR", "name": "Äußere Gärtnerstraße", "from": "A", "to": "B"},
+    {"id": "BA", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B", "to": "A", "speedLimitKmh": 1.5e1}
+  ],
+  "lanes": [
+    {"id": "AB-0", "edgeId": "AB", "index": 0, "widthM": 3.25, "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]},
+    {"id": "BA-0", "edgeId": "BA", "index": 0, "widthM": 3.25, "allowedTypes": ["CAR"]}
+  ],
+  "movements": [],
+  "destinations": [
+    {"id": "ziel-cafe", "name": "Café „Zur Brücke“ 😀", "kind": "SHOP", "accessJunction": "B", "xM": 90, "yM": 10, "capacity": 4}
+  ]
+}

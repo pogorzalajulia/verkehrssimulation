@@ -1,0 +1,7 @@
+build/
+out/
+bin/
+bin-test/
+.idea/workspace.xml
+.idea/shelf/
+*.class

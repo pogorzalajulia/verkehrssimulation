@@ -1,0 +1,330 @@
+Sauberer Build aus verkehrssimulation_S16.zip unter JDK 27 (Cloud-Container, Linux x86_64), 22.11.2026
+Ordner: …/prüf ordner s16/verkehrssimulation (Umlaut und Leerzeichen), ohne LANG/LC_ALL gestartet
+Zeilen „Picked up JAVA_TOOL_OPTIONS/_JAVA_OPTIONS“ der Container-Umgebung entfernt.
+
+== Umgebung
+prüf ordner s16/verkehrssimulation
+openjdk version "27.0.1.1" 2026-11-17
+OpenJDK Runtime Environment (build 27.0.1.1+4-1-26.10.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 27.0.1.1+4-1-26.10.1-Ubuntu, mixed mode, sharing)
+javac 27.0.1.1
+== scripts/build.sh
+== Java-Umgebung ==
+openjdk version "27.0.1.1" 2026-11-17
+OpenJDK Runtime Environment (build 27.0.1.1+4-1-26.10.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 27.0.1.1+4-1-26.10.1-Ubuntu, mixed mode, sharing)
+javac 27.0.1.1
+== Kompilieren (--release 27) ==
+== Tests ==
+Java 27.0.1.1 (Ubuntu), Assertions aktiv
+  OK    common › 5 km/h entsprechen 5/3,6 m/s                                                 5 ms
+  OK    common › Tageszeit wird aus ganzen Sekunden formatiert                                2 ms
+  OK    common › Zufallsstrom: gleicher Startwert, gleiche Folge; Fortsetzung über Zähler      1 ms
+  OK    common › Zufallsströme sind getrennt (Strom 1 ≠ Strom 2)                              0 ms
+  OK    common › Zufällige Flottengröße 15 + floor(36u) liegt in [15, 50]                     2 ms
+  OK    common › Auswahl aus leerer Liste ist ein benannter Fall                              0 ms
+  OK    common › Konfiguration prüft Subschritte und Abstände                                 8 ms
+  OK    common › IDs werden geprüft                                                           0 ms
+  OK    map › Einstiegskarte: 5 Knoten, 8 gerichtete Straßen, Ziele an den Enden              2 ms
+  OK    map › Rechtsverkehr: Spur 0 liegt rechts in Fahrtrichtung, auch in der Gegenrichtung      1 ms
+  OK    map › Gerade Durchfahrt W→O ist so lang wie die Mittellinien (320 m)                  1 ms
+  OK    map › Abbiegearten an K: von W nach S rechts, nach N links, kein Wenden               1 ms
+  OK    map › Konflikte: Querverkehr schneidet sich, Gegenverkehr geradeaus nicht             1 ms
+  OK    map › Testnetz aus 8.5: Länge A→C 100 m, ausdrückliche Fahrbeziehung                  0 ms
+  OK    map › Validierung: fehlende Referenz meldet Pfad $.edges[1].to und Wert Z             1 ms
+  OK    map › Validierung: identische Endpunkte, doppelte IDs, verwaistes Ziel                1 ms
+  OK    map › Validierung: Fahrbeziehung zwischen nicht verbundenen Spuren wird abgewiesen      1 ms
+  OK    map › Polylinie: Pose, Bogenlänge und Versatz                                         0 ms
+  OK    map › Mehrspurige Straße: Spurmitten nebeneinander, Index 0 außen rechts              0 ms
+  OK    vehicle › 8 m/s ab 25 m: nach 1 s 33 m, nach 2 s 41 m (je 10 Subschritte)             0 ms
+  OK    vehicle › Stehendes Fahrzeug ohne Beschleunigung bleibt stehen                        0 ms
+  OK    vehicle › 12 m/s mit −6 m/s²: 12 m im 3-s-Fenster, Stillstand nach 2 s                0 ms
+  OK    vehicle › Stillstand innerhalb eines Schritts: kein Rückwärtsfahren                   0 ms
+  OK    vehicle › Ungültige Werte werden abgewiesen                                           3 ms
+  OK    vehicle › Anhalteweg und Umkehrung passen zusammen                                    0 ms
+  OK    vehicle › IDM: Gleichgewichtsabstand s0 + v·T (10 m/s → 22 m)                         0 ms
+  OK    vehicle › Katalog: zehn Typen mit den Werten aus 5.2.1                                0 ms
+  OK    routing › Fahrzeitbeispiel 5.5: 300 m bei 20/10 m/s = 30 s, 400 m bei 20 m/s = 20 s      1 ms
+  OK    routing › Einstiegskarte: berechneter Weg S → K → N                                   9 ms
+  OK    routing › Schnellerer längerer Weg wird gewählt; für das Fahrrad der direkte          5 ms
+  OK    routing › Einbahnstraße: Gegenrichtung ist unerreichbar                               1 ms
+  OK    routing › Start gleich Ziel, unbekannter Start und unbekanntes Ziel sind getrennte Ergebnisse      2 ms
+  OK    routing › Parallele Straßen bleiben unterscheidbar; Gleichstand stabil nach ID       22 ms
+  OK    routing › Abbiegeverbot über fehlende Fahrbeziehung wird beachtet                     0 ms
+  OK    routing › Feste Teststrecke W → K → O ist gültig                                      1 ms
+  OK    routing › Gerichtete Kante rückwärts befahren wird mit Hinweis auf die Gegenrichtung abgewiesen      2 ms
+  OK    routing › Unverbundene Teststrecke erhält eine konkrete Fehlermeldung                 4 ms
+  OK    routing › Für den Typ verbotene Teststrecke wird abgewiesen                           0 ms
+  OK    umleitung › Schwelle 45 s: 189 s gegen 145 s bleibt, 190 s gegen 145 s wechselt       0 ms
+  OK    umleitung › Schwelle ist ganzzahlig 30–60 s und gilt beidseitig                       1 ms
+  OK    umleitung › Prüfszenario: Restfahrzeit ab demselben Verzweigungspunkt, Stau 2 s je Fahrzeug, Ampel je Übergang      4 ms
+  OK    umleitung › Unvermeidlicher Rest der Zufahrt zählt zu beiden Prognosen und ändert die Entscheidung nicht      1 ms
+  OK    umleitung › Ohne Verkehrslage wählt der Schätzer die freie Fahrzeit; Stau verschiebt die Wahl      2 ms
+  OK    umleitung › Zeit bis Grün aus festem Umlauf: 0 s bei Grün, sonst bis zum nächsten passenden Grün      2 ms
+  OK    traffic › Freie Kreuzung mit Platz: Freigabe                                          1 ms
+  OK    traffic › Konfligierende Freigabe sperrt; verträgliche Gegenrichtung nicht            0 ms
+  OK    traffic › Volles Anschlussstück verhindert die Einfahrt                               0 ms
+  OK    traffic › Freigaben: mehrere je Fahrzeug, Freigabe einzeln aufhebbar                  0 ms
+  OK    vorfahrt › Feste Ampel A3: Zustände bei t = 39, 40, 43, 45, 65, 68 und 70 s           8 ms
+  OK    vorfahrt › Gelb und Alles-Rot sind feste Vorgaben; Grünzeiten werden geprüft          0 ms
+  OK    vorfahrt › Vorfahrtsachse: Hauptstraße an A2/A3, gegenüberliegende Sammelstraßen an B2      3 ms
+  OK    vorfahrt › Rot: keine Einfahrt, Grund nennt Ampel und Richtung als Text               6 ms
+  OK    vorfahrt › Ampel: Linksabbieger wartet auf Gegenverkehr derselben Grünphase           4 ms
+  OK    vorfahrt › T-Kreuzung A2: Nebenzufahrt wartet auf die Hauptstraße, Hauptstraße nicht auf die Nebenzufahrt      1 ms
+  OK    vorfahrt › Rechts vor links an B1 (unbeschildert)                                     1 ms
+  OK    vorfahrt › Stoppschild an B2: erst nach mindestens 1 s Stillstand                     1 ms
+  OK    vorfahrt › Kreisverkehr: Einfahrt wartet auf Fahrzeuge im Ring                        0 ms
+  OK    vorfahrt › Vorrang zählt nur, wenn der Bevorrechtigte selbst fahren kann              0 ms
+  OK    stauerkennung › Zwei stehende Fahrzeuge bilden auch nach 60 s keinen Stau, drei nach genau 30 s     20 ms
+  OK    stauerkennung › 29 s reichen nicht, 30 s schon (Subschritte zu 0,1 s)                 2 ms
+  OK    stauerkennung › Genau 5 km/h zählt nicht als langsam, knapp darunter schon (gleiche Umrechnung)      5 ms
+  OK    stauerkennung › Drei stehende Pkw (4,5 m) mit 2-m-Lücken ergeben 17,5 m Staulänge      0 ms
+  OK    stauerkennung › Lücke über 12 m trennt die Gruppe; genau 12 m verbindet               1 ms
+  OK    stauerkennung › Unterbrechung setzt die Serie zurück; Ende und neuer Eintritt zählen je einmal      7 ms
+  OK    stauerkennung › Straßenwechsel beendet die Serie; je Straße und Richtung höchstens ein aktiver Stau      8 ms
+  OK    stauerkennung › Spuren derselben Richtung: überlappende Intervalle werden vereinigt und an der Straße begrenzt      0 ms
+  OK    sensoren › Standardausstattung: je Zufahrtsspur Schleife, Hauptachse Radar, Nebenrichtung Kamera      7 ms
+  OK    sensoren › Schleife: Durchfahren des ganzen Feldes in einem Subschritt erzeugt einen Impuls; Stehen genau einen     12 ms
+  OK    sensoren › Schleife liegt 5 bis 3 m vor der Linie: ein an der Linie wartender Pkw belegt sie      6 ms
+  OK    sensoren › Reichweiten: Radar 80 m (Nebel 60 m), Kamera 100 m (Nebel 30 m)            1 ms
+  OK    sensoren › Nachfrage: wartend (< 2 m/s) zählt als Q, Ankunft ≤ 8 s als A, weiter entfernt gar nicht      1 ms
+  OK    sensoren › Zwei Sensoren erfassen dasselbe Fahrzeug: es zählt je Phase nur einmal      1 ms
+  OK    sensoren › Ausfall meldet „unbekannt“; nur Schleife: geschätzte Anforderung; Spur ohne Messung: Ersatzanforderung      3 ms
+  OK    adaptiv › Ruhe ohne Anforderung, eine Anforderung startet sofort aus der Alles-Rot-Ruhe      2 ms
+  OK    adaptiv › Mindestgrün 15 s: stärkere Nachfrage wartet; danach Wechsel mit Gelb 3 s und Alles-Rot 2 s      7 ms
+  OK    adaptiv › Höchstgrün 50 s: auch bei alleiniger fortbestehender Nachfrage beginnt dann der Übergang      7 ms
+  OK    adaptiv › Höchstgrün mit konkurrierender Anforderung: danach erhält die vorgemerkte andere Phase Grün     13 ms
+  OK    adaptiv › Fairness: Wartet eine Anforderung 90 s, erhält sie unter anhaltender Last die nächste sichere Phase (drei Phasen)     12 ms
+  OK    adaptiv › Gleichstand: älteste Anforderung gewinnt, danach die feste Phasen-ID        0 ms
+  OK    adaptiv › Anforderung endet mit der Bedienung oder einer gesunden Nullmeldung, nicht mit „unbekannt“      0 ms
+  OK    adaptiv › Fahrzeitschätzung adaptiv: ohne Vorgeschichte 20 s, danach Mittel der letzten fünf Rotzeiten minus verstrichener Rotzeit     12 ms
+  OK    adaptiv › Zustandsfolge bei wechselnder Nachfrage: Grün 15–50 s, immer Gelb 3 s und Alles-Rot 2 s     81 ms
+  OK    adaptiv › Anlage: Sensorausfall → nach 3 s Ersatzprogramm an sicherer Grenze; nach 5 s Beobachtbarkeit zurück     27 ms
+  OK    adaptiv › Anlage: Moduswechsel fest → adaptiv erst zu Beginn eines Grüns des festen Umlaufs      2 ms
+  OK    adaptiv › Ampelausfall: warten bis geräumt, dann Vorfahrtsschilder; Einschalten mit Gelb 3 s und Räumzeit      5 ms
+  OK    einsatzprioritaet › Festzeit, drei Phasen: reguläres Grün 40 s läuft aus, Gelb 3 s, Alles-Rot 2 s, dann angeforderte Phase statt der regulären      2 ms
+  OK    einsatzprioritaet › Festzeit: Anforderung für die gerade grüne Phase verlängert nichts      2 ms
+  OK    einsatzprioritaet › Adaptiv: Einsatzanforderung zieht die Nebenphase nach 15 s Mindestgrün vor; Gelb und Alles-Rot bleiben      2 ms
+  OK    einsatzprioritaet › Gleichzeitige Anforderungen: zuerst Schwere, dann Anforderungszeit, dann ID      0 ms
+  OK    einsatzprioritaet › Vorrang des Einsatzfahrzeugs ersetzt keine freie Konfliktfläche: Bus auf der Kreuzung verzögert die Einfahrt      1 ms
+  OK    ereignisse › Schwere aus |Δv|: unter 3 m/s leicht, 3 bis unter 8 mittel, ab 8 schwer; Zufallswert 60/30/10 %      0 ms
+  OK    ereignisse › Aufgabenplan schwerer Unfall: alle ab t = 100 vor Ort → Absichern 145, Versorgen 235, Bergen 265, Räumen 325      7 ms
+  OK    ereignisse › Fehlt der Rettungswagen, beendet die Feuerwehr ihre Aufgabe; Räumen wartet sichtbar und setzt danach fort      0 ms
+  OK    ereignisse › Aufgaben je Ereignis: Panne nur Räumen, leicht Absichern → Räumen, mittel mit Versorgen      0 ms
+  OK    ereignisse › Ende einer Baustelle hebt die überlagerte Unfallsperre nicht auf – in beiden Einfügereihenfolgen     11 ms
+  OK    ereignisse › Vollsperrung hat Vorrang; eine offene Spur bleibt nutzbar (auch versetzt); Übergänge an gesperrten Enden entfallen      1 ms
+  OK    ereignisse › Mehrere Geschwindigkeitsauflagen: das kleinste verbleibende Limit gilt, unabhängig von der Reihenfolge      0 ms
+  OK    ereignisse › Zufallsunfall: D = 0,5 und Regen ergibt p = 0,0028; u knapp darunter löst aus, u = p nicht      0 ms
+  OK    ereignisse › Zufallsversuch zieht genau drei vorbereitete Werte; ohne Fahrzeug oder Dichte wird nichts gezogen      1 ms
+  OK    ereignisse › Kontaktschlüssel: kleinere ID zuerst, Paar ohne Zeit für wiederholte Erkennungen      2 ms
+  OK    wetter › Wettertabelle: Regen 50 km/h → 42,5 km/h und 3,0 → 2,25 m/s²; Schnee und Glätte bremsen verschieden      0 ms
+  OK    wetter › Wetterplan: Wechsel genau zu den Planzeiten, aufsteigend und höchstens einer je Zeitpunkt      1 ms
+  OK    wetter › Zufallswechsel: Prüfung alle 900 s mit zwei Ziehungen; dieselbe Folge bei gleichem Startwert      3 ms
+  OK    wetter › Manueller Eingriff stellt den Modus auf „manuell“; spätere Planeinträge wirken nicht mehr      0 ms
+  OK    wetter › Tageslicht: 06:00–08:00 und 18:00–20:00 stufenlos, getrennt vom Wetter       0 ms
+  OK    simulation › Ein Schritt = genau 1 s Modellzeit mit 10 Subschritten                  42 ms
+  OK    simulation › Teilung 5 und 20 Subschritte ergeben ebenfalls je 1 s                    9 ms
+  OK    simulation › Kantenwechsel überträgt die Restbewegung (8 m: 3 m + 2 m Kreuzung + 3 m)      2 ms
+  OK    simulation › Ohne Freigabe hält das Fahrzeug an der Haltelinie statt durchzuspringen      2 ms
+  OK    simulation › Ein Fahrzeug vor seiner Abfahrtszeit bleibt am Startort                 17 ms
+  OK    simulation › M3: zwei Fahrzeuge fahren sofort los und erreichen unterschiedliche Ziele    240 ms
+  OK    simulation › M3: alle 15 Fahrzeuge kommen an, ohne Überlappung und ohne Konflikt    148 ms
+  OK    simulation › Gleichzeitige Abfahrt an derselben Einfahrt: nacheinander, ohne Überlappung     35 ms
+  OK    simulation › Unverbundene feste Strecke: konkrete Meldung, Fahrzeug bleibt in der Flotte und fährt nicht      2 ms
+  OK    simulation › Reproduzierbarkeit: zwei Läufe ergeben identische Zustände             136 ms
+  OK    simulation › Snapshot: jede ID genau einmal, Flotte konstant, Ankunft erzeugt keine neue Instanz     53 ms
+  OK    simulation › Befehle wirken an der nächsten Tickgrenze in Eingangsreihenfolge         5 ms
+  OK    simulation › Fehlerhafter Befehl wird protokolliert und ändert den Lauf nicht         1 ms
+  OK    fahrten › Mischung für 30: 15 Pkw, 3 Lkw, 2 Motorräder, 2 Busse, 1 Straßenbahn, 3 Fahrräder + 4 Einsatz      1 ms
+  OK    fahrten › Mischung für 15 und 50: Summe exakt, Reste nach Größe und Typreihenfolge      2 ms
+  OK    fahrten › Einsatzkontingent = alle Plätze; mehr Einsatzfahrzeuge als Plätze wird abgewiesen      0 ms
+  OK    fahrten › Zufällige Flottengröße: reproduzierbar mit Startwert, Bereich 15–50        55 ms
+  OK    fahrten › Referenzstadt: Standardflotte an passenden Standorten, Straßenbahn am Gleisdepot     36 ms
+  OK    fahrten › Ungeeignete Kombination: Straßenbahn ohne Gleis wird mit Typ und Karte abgewiesen      4 ms
+  OK    fahrten › Gleicher Startwert ⇒ gleiche geplante Abfahrten samt Zielen; anderer Startwert ⇒ anderer Plan     60 ms
+  OK    fahrten › Referenztag: Abfahrten zur Arbeit 06:00–08:00, Rückfahrten 15:00–18:00, Lkw ab 06:00     19 ms
+  OK    fahrten › Gleiche Fahrzeuge fahren nach Aufenthalt weitere Ziele an (Lehrlauf, 30 min)   1942 ms
+  OK    fahrten › Nächste Fahrt frühestens nach tatsächlicher Ankunft und Mindestaufenthalt   1125 ms
+  OK    fahrten › Manuelle Zielzuweisung steht getrennt im Plan und wird vor der automatischen ausgeführt    490 ms
+  OK    fahrten › Spätere Startzeit: verstrichene Planzeiten führen zu sofortiger Abfahrt, nie zu negativen Zeiten     60 ms
+  OK    parken › Stellplatzverwaltung: frei → reserviert → belegt → frei                      0 ms
+  OK    parken › Zwei Pkw konkurrieren um den letzten Platz: genau einer erhält ihn, der andere den Ersatzparkplatz      7 ms
+  OK    parken › Platzbilanz und IDs stimmen nach Ankunft, Ausweichen und erneuter Abfahrt     16 ms
+  OK    parken › Ohne Ersatz wartet das Fahrzeug sichtbar vor dem Ziel und parkt nach Freigabe     11 ms
+  OK    parken › Unbegrenztes Parkprofil: kein Ausweichen, beide parken am Markt              5 ms
+  OK    parken › Entfernen während der Fahrt: Fahrt abgebrochen, Reservierung frei, IDs werden nicht neu vergeben      2 ms
+  OK    parken › Hinzufügen prüft Standort, Stellplatz und Flottengröße                      15 ms
+  OK    knoten › Rechts vor links: vier gleichzeitig ankommende Fahrzeuge – Wartezyklus wird nach ältester Anforderung aufgelöst     12 ms
+  OK    knoten › Stoppschild B2: jedes Fahrzeug der Nebenzufahrt steht vor der Einfahrt mindestens 1 s    730 ms
+  OK    knoten › Referenzstadt mit Ampeln und Vorfahrt: konfliktfrei, Wartegrund „Ampel“ sichtbar, alle Fahrten enden    997 ms
+  OK    knoten › Ampelanzeige im Snapshot: Zustand, Restzeit und Signalbild je Zufahrtsspur     27 ms
+  OK    verkehrsfluss › Normales Bremsmanöver und Schlange aus drei Pkw: Betriebsbremsung genügt, Stau mit 17,5 m     10 ms
+  OK    verkehrsfluss › Spurwechselkonflikt: zwei Pkw wollen dieselbe Lücke – genau einer erhält sie, der andere nennt den Grund      2 ms
+  OK    verkehrsfluss › Schiedsrichter: notwendiger Wechsel vor freiwilligem, getrennte Lücken werden beide vergeben      0 ms
+  OK    verkehrsfluss › Beide Pkw erreichen über die mittlere Spur ihr Ziel – nacheinander und überlappungsfrei     16 ms
+  OK    verkehrsfluss › Überholen eines Fahrrads auf zweispuriger Straße und Rückkehr nach rechts     27 ms
+  OK    verkehrsfluss › M5-Szenario: Stau vor der Ampel entsteht und endet; Umleitung erst ab 45 s Ersparnis   1145 ms
+  OK    verkehrsfluss › M5-Szenario mit Schwelle 60 s: dieselben Prognosen, aber keine Umleitung    695 ms
+  OK    ampelbetrieb › Lehrlauf adaptiv: konfliktfrei, alle Fahrten enden, weniger Wartezeit als fest, Begründung als Text   1481 ms
+  OK    ampelbetrieb › Nebenrichtung erhält unter anhaltender Hauptnachfrage eine sichere Phase; die Sensoranzeige erklärt sie     98 ms
+  OK    ampelbetrieb › Sensorausfall an A3: Ersatzprogramm, Rückkehr hält Gelb und Räumzeit ein; Protokoll getrennt vom Ampelausfall    430 ms
+  OK    ampelbetrieb › Ampelausfall an A3: Einfahrten warten bis geräumt, dann Vorfahrtsschilder; Wiederanlauf mit Gelb und Räumzeit    654 ms
+  OK    ampelbetrieb › Stadtweiter Moduswechsel im Lauf wird an der sicheren Phasengrenze übernommen     81 ms
+  OK    ampelbetrieb › Schleife bei 1 Subschritt je Sekunde: Durchfahrten erzeugen Impulse; Nebel verkürzt die Kamera auf 30 m    136 ms
+  OK    ereignisbetrieb › S10-Abnahme: Kollision und vorbereiteter Zufallsunfall erscheinen mit unterschiedlichen Ursachen    214 ms
+  OK    ereignisbetrieb › Regeltreue Fahrweise im selben Ablauf: keine Kollision (Fehler nur im eigenen Szenario)     30 ms
+  OK    ereignisbetrieb › S10-Abnahme: Schnee und Glätte ergeben andere Bremswege (gleiche Ausgangsgeschwindigkeit)     12 ms
+  OK    ereignisbetrieb › Regen: Pkw auf der 50-km/h-Straße fährt höchstens 42,5 km/h; Schätzer rechnet mit Faktor 0,85      4 ms
+  OK    ereignisbetrieb › Nebel aus dem Wetter: Kamera der Nebenrichtung sieht nur 30 m (Sensorwahrnehmung)      1 ms
+  OK    ereignisbetrieb › S10-Abnahme: Ende der Baustelle hebt die überlagerte Unfallsperre im Lauf nicht auf    111 ms
+  OK    ereignisbetrieb › Panne auf zweispuriger Strecke: Vorbeifahrt links, Räumen 60 s ab Ankunft des Abschleppers, danach frei     63 ms
+  OK    ereignisbetrieb › Sperrung im Modus „Umleiten“: jede legale Ersatzroute ohne Ersparnisschwelle, Nachweis mit Auslöser     22 ms
+  OK    ereignisbetrieb › Sperrung im Modus „Warten“: Halt vor der Sperre, Weiterfahrt nach der Freigabe     85 ms
+  OK    ereignisbetrieb › Manuelle Sperre ohne Endzeit bleibt eigener Grund; Freigabe nur für genau diesen Grund      8 ms
+  OK    ereignisbetrieb › Ampelausfall als Ereignis: 120 s Rückfallbetrieb, danach geordneter Wiederanlauf, konfliktfrei     80 ms
+  OK    ereignisbetrieb › Hohe Nachfrage: zusätzliche Fahrten im Fenster; belegte Fahrzeuge verzögern Starts sichtbar     88 ms
+  OK    ereignisbetrieb › Kandidatensuche schließt gesperrte Straßen aus; ohne Ersatz ist das Ziel unerreichbar      0 ms
+  OK    einsatzbetrieb › Wahrnehmung: Horn bis genau 300 m entlang des Weges, 301 m ohne Sicht nicht; Nebel 30 m sichtbar      0 ms
+  OK    einsatzbetrieb › Geometrie: Gasse zwischen linker und rechter Nachbarspur, Rand mit Seitenraum, nie Gegenverkehr      1 ms
+  OK    einsatzbetrieb › Disposition: Warteschlange nach Schwere, Eingang, ID; Fahrzeugwahl nach Anfahrt, dann kleinerer ID      1 ms
+  OK    einsatzbetrieb › S11-Abnahme: schwerer Unfall startet den Aufgabenplan; Rettungsgasse; Freigabe nach der letzten Aufgabe    396 ms
+  OK    einsatzbetrieb › S11-Abnahme: fehlender Rettungswagen – genau die abhängige Arbeit bleibt offen und sichtbar     94 ms
+  OK    einsatzbetrieb › S11-Abnahme: wartende Einsätze nach Schwere und Eingang – der spätere schwere Unfall erhält die Polizei zuerst    160 ms
+  OK    einsatzbetrieb › Einspurige Wohnstraße ohne Platz: Fahrzeug fährt zur nächsten Ausweichstelle, Einsatzfahrzeug überholt nicht    278 ms
+  OK    einsatzbetrieb › Martinshorn aus: nur Sicht wirkt (Sandbox-Schalter); Einsatzfahrzeug bleibt ohne Sondersignal nach Rückkehr frei     65 ms
+  OK    linienbetrieb › Fahrgastwechsel: 56/60 an Bord, 8 aus, 20 warten → 12 ein, 8 bleiben, 60 an Bord, 40 s      0 ms
+  OK    linienbetrieb › Ring: Bus bedient alle Halte in Reihenfolge, am Endpunkt steigen alle aus, Summen bleiben erhalten     48 ms
+  OK    linienbetrieb › Frühe Ankunft: Abfahrt frühestens zur Sollzeit und nach dem Fahrgastwechsel     29 ms
+  OK    linienbetrieb › Voller Bus lässt Fahrgäste an der Haltestelle zurück                 17 ms
+  OK    linienbetrieb › Zu knapper Takt: Fahrplanprüfung warnt, verspäteter Bus wird nicht verdoppelt     86 ms
+  OK    linienbetrieb › Fahrten ohne Bus oder mit ausgefallenem Bus bleiben mit Grund unbedient     31 ms
+  OK    linienbetrieb › Sperrung auf der Linie: Bus wartet auf seiner festen Linie und meldet eine Linienunterbrechung     36 ms
+  OK    linienbetrieb › S12-Abnahme: Bus und Straßenbahn bedienen ihre Linien in der Referenzstadt    852 ms
+  OK    rad-und-fussverkehr › Radweglücke: Rad nimmt Uferweg, die Lücke B–C legal auf der Fahrbahn und die Radbrücke      2 ms
+  OK    rad-und-fussverkehr › Durchgehender Radweg hat Vorrang; Übergänge Radweg–Fahrbahn nur an ausdrücklichen Anschlüssen      5 ms
+  OK    rad-und-fussverkehr › S12-Abnahme: gesperrte Straßenbrücke – Pkw fahren Umweg, Räder unverändert über die Radbrücke     31 ms
+  OK    rad-und-fussverkehr › Gehweg über eine Fahrbahn ohne Markierung wird abgewiesen; Wege führen über markierte Übergänge     21 ms
+  OK    rad-und-fussverkehr › Querung von 7 m dauert bei 1,4 m/s genau 5 s                    2 ms
+  OK    rad-und-fussverkehr › S12-Abnahme: Zebrastreifen – Pkw halten für wartende Personen, niemand quert neben einem Fahrzeug    136 ms
+  OK    rad-und-fussverkehr › Fußgängerampel: Fahrzeuge bleiben gesperrt, bis die letzte Person geräumt hat    109 ms
+  OK    rad-und-fussverkehr › Grundmenge 12 in der Referenzstadt; zusätzliche Starts und Ziele sind für Vergleichsläufe gleich   1157 ms
+  OK    rad-und-fussverkehr › Belegter Startplatz: Startanforderung bleibt erhalten und wird später erfüllt      0 ms
+  OK    karteneditor › Kurve: Länge entlang des Bogens, Gegenrichtung gespiegelt, Spuren beidseitig versetzt, Verbindungen erzeugt      5 ms
+  OK    karteneditor › S13-Abnahme: in Pause eine Kurve bauen und übernehmen – ein Fahrzeug fährt sie zum neuen Ziel     26 ms
+  OK    karteneditor › Ungültige Bearbeitungen werden mit Stelle gemeldet; der letzte gültige Entwurf bleibt erhalten     11 ms
+  OK    karteneditor › S13-Abnahme: Löschvorschau (Lkw auf der Straße, Buslinie, reservierter Parkplatz) – Abbrechen lässt alles gleich     62 ms
+  OK    karteneditor › Gebundenes Einsatzfahrzeug mit der Straße entfernt: Einsatz bleibt, Aufgabe wartet, neue Zuteilung wird versucht    455 ms
+  OK    karteneditor › Spur entfernen: nur Fahrzeuge auf der entfallenden Spur werden entfernt, Nachbarspur bleibt    218 ms
+  OK    karteneditor › Kartenänderung nur in Pause; ein veralteter Entwurf wird abgewiesen     11 ms
+  OK    kartengenerator › S13-Abnahme: gleiche Variante und gleicher Startwert ergeben dieselbe Karte, ein anderer Startwert eine andere     82 ms
+  OK    kartengenerator › Generierte Karten: verbundenes Netz, Hauptachse, Ziele, Wachen, Bus- und Straßenbahnlinie; Ringstadt mit Kurven    229 ms
+  OK    kartengenerator › Abgelehnter Entwurf nennt einen lesbaren Grund (unerreichbares Ziel)      0 ms
+  OK    json › Zeichenketten mit Umlauten, Anführungszeichen, Rückstrich, Steuerzeichen und Emoji überstehen den Rundlauf      3 ms
+  OK    json › Zahlen: ganze Werte ohne Nachkommastellen, Gleitkommazahlen bitgenau, -0.0 bleibt, NaN ist nicht darstellbar     52 ms
+  OK    json › Syntaxfehler nennen Zeile und Spalte: Zeichenkette, Zahl, Komma, Klammer, Wort, Kommentar, Restinhalt      5 ms
+  OK    json › Doppelte Feldnamen werden mit Pfad und Position abgewiesen, tiefe Schachtelung begrenzt      0 ms
+  OK    json › Ungültige UTF-8-Bytes werden mit Byteposition gemeldet; ein Byte-Order-Mark wird ignoriert      0 ms
+  OK    json › Vergleich nach Wert: 1.50 = 1.5, Feldreihenfolge egal, erste Abweichung mit Pfad      0 ms
+  OK    json › Schreiber: kurze Objekte einzeilig, lange eingerückt; Ausgabe ist wieder lesbar      0 ms
+  OK    kartendatei › Gültige Testkarte des Auftrags: drei Knoten, zwei Kanten, 100 m von A nach C, Route A→C über AB und BC     47 ms
+  OK    kartendatei › Fehlender Knoten Z: Pfad $.edges[1].to, Wert Z, fehlende Referenz; der aktive Lauf bleibt erhalten    161 ms
+  OK    kartendatei › Tippfehler speedLimitKh wird mit Pfad zurückgewiesen, Version 2 nennt gelieferte und unterstützte Version      6 ms
+  OK    kartendatei › Weitere Befunde mit Pfad: falsche Dateiart, Spur-ID, fehlende Spur, Bewegung, Typ, Wertebereich, doppelte Kante     14 ms
+  OK    kartendatei › Rundlauf mit Umlauten und Escapes: Namen, Revision, -0.0, Exponent und Zulassungen bleiben erhalten     20 ms
+  OK    kartendatei › Alle eingebauten und generierten Karten überstehen den Rundlauf; die Kartenressourcen entsprechen dem Code    223 ms
+  OK    kartendatei › Geladene Karte: Referenzstadt erhält die Standardflotte, eine Karte ohne Ziele einen Lauf ohne Flotte mit Grund     28 ms
+  OK    zustandsdatei › S14-Abnahme: gespeicherter Lauf (Gelb, laufende Stauzeit/Einsatz, ausstehender Befehl) setzt sich 120 s tickgleich fort   5560 ms
+  OK    zustandsdatei › Prüfweg 4: Straße in der Pause löschen, betroffene Route prüfen, beim nächsten Tick speichern, laden, 120 s vergleichen   4012 ms
+  OK    zustandsdatei › Fortsetzung in fünf weiteren Szenarien (Ereignisse, Kollision, Rad, Ringstadt, Einsatzstrecke) tickgleich über 120 s  10573 ms
+  OK    zustandsdatei › Veränderte Zustandsdatei: Abweichung beim Nachrechnen mit Pfad; aktiver Lauf und Steuerung bleiben unverändert    109 ms
+  OK    zustandsdatei › S15: Zustandsdatei aus S14 (ohne Messprotokoll und neue Zeitreihenspalten) bleibt ladbar; veränderter Messwert fällt auf    165 ms
+  OK    zustandsdatei › Unbekannter Verweis und unbekannte Variante im Stand: Pfad bis in Journal und eingebettete Karte    101 ms
+  OK    zustandsdatei › Nicht speicherbar: Lauf ohne Szenario und Befehle, die keine Bedienbefehle sind      8 ms
+  OK    zustandsdatei › Zustandsdatei enthält Karte mit Revision, Parameter, Tick, IDs, Fahrzeuge mit Heckbelegung, Fahrten, Signale, Zufall    281 ms
+  OK    speichersicherheit › S14-Abnahme: erzwungener Schreibfehler erhält die letzte gültige Datei; keine Reste, Meldung statt Erfolg     34 ms
+  OK    speichersicherheit › Kein atomarer Austausch am Ziel möglich: Abbruch mit konkreter Meldung, gültige Fassung bleibt     10 ms
+  OK    speichersicherheit › Ersetzen sichert das gültige Original; ein beschädigtes Original ersetzt nie eine gültige Sicherung     14 ms
+  OK    speichersicherheit › Geschriebene Datei muss die Prüfung bestehen; fehlender Zielordner wird gemeldet      9 ms
+  OK    speichersicherheit › Defekte Hauptdatei: die geprüfte Sicherung wird mit dem wiederherzustellenden Stand beschrieben    266 ms
+  OK    speichersicherheit › Gleichzeitige Aufträge für dasselbe Ziel laufen nacheinander und hinterlassen eine gültige Datei     49 ms
+  OK    ergebnisdatei › Ergebnis: Messfenster [von, bis), Hauptstichprobe, Aufwärmfahrten, offene Fahrten und Zeitreihen nachprüfbar    722 ms
+  OK    ergebnisdatei › Leere Stichprobe ergibt „keine Daten“ statt 0; Ankunft genau zur Endzeit zählt zum nächsten Fenster    199 ms
+  OK    ergebnisdatei › Ergebnisdatei: Speichern, Laden ohne Simulation, gleiche Werte; fehlende Werte als null; Ansicht zeigt sie an    585 ms
+  OK    fehlverhalten › Profile: Verstoßart aus der Profil-ID; gespeicherte Profile bleiben ohne neues Feld lesbar      0 ms
+  OK    fehlverhalten › S16: Fehlverhalten „zu schnell“ – bis 1,2 × Straßenlimit, nie über der Typgrenze, je Straße mit Höchstwert protokolliert    223 ms
+  OK    fehlverhalten › S16: Fehlverhalten „missachtet Rot“ – Absicht und Einfahrt getrennt, nur bei freier Konfliktfläche, keine Kollision    246 ms
+  OK    fehlverhalten › Rotfahrer wartet, solange die Konfliktprüfung die Einfahrt verweigert (Grund im Detail), und behält eine erteilte Freigabe     43 ms
+  OK    fehlverhalten › Regeltreue Läufe: kein Regelverstoß (Lehrlauf 30 min, Fehlverhalten nur im eigenen Szenario)    477 ms
+  OK    fehlverhalten › Sandbox: Fahrzeug mit vorausschauendem bzw. Fehlverhaltensprofil hinzufügen; Stand mit diesem Befehl speicher- und ladbar     64 ms
+  OK    sandbox › Sandbox: Unfall und Panne manuell auslösen – Ereignis mit Ursache „manuell“, gewählter Schwere und Protokolleintrag     55 ms
+  OK    sandbox › Sandbox: Baustelle einrichten und Straße sperren – Sperrgrund sichtbar; Freigabe hebt genau diese Sperrung auf      7 ms
+  OK    sandbox › Sandbox: Fußgänger setzen, Wetter wählen, Ampelmodus stadtweit umstellen – jeweils an der nächsten Tickgrenze     32 ms
+  OK    vergleich › Differenz adaptiv − fest: Vorzeichen, Prozent vom festen Wert, keine Hinweise bei gleicher Stichprobe      1 ms
+  OK    vergleich › Differenz: Nenner 0, fehlende Stichprobe und ungleiche Fallzahlen werden begründet      0 ms
+  OK    vergleich › Kreuzungsdurchfahrt: ein Fahrzeug zählt einmal beim Räumen, Einfahrten je gerichteter Straße, Strecke und Tempo      7 ms
+  OK    vergleich › Messvertrag: Durchfahrt genau zur Endzeit gehört zum nächsten Fenster      3 ms
+  OK    vergleich › Vorbereiteter Start: Fahrtenplan 3 : 1, gleicher Fingerabdruck für fest und adaptiv, anderer Startwert ändert ihn     41 ms
+  OK    vergleich › S15-Abnahme: Paarvergleich Hauptachse (Startwert 42) – gleiche Ausgangslage, Differenz adaptiv − fest an den Einzelwerten nachprüfbar   2512 ms
+  OK    vergleich › Grünzeiten an A3: fest mit leeren Grünzeiten bei schwachem Verkehr, adaptiv ohne leere Grünzeit, dafür Ruhe   1034 ms
+  OK    vergleich › Baustelle: 06:25–06:40 keine Einfahrt nach A2-A3, Ausweichverkehr über andere Straßen, danach wieder befahren   1520 ms
+  OK    vergleich › Wetter und Einsatz: gleicher Unfall in beiden Läufen, Anfahrtszeiten und Platzmachen mit registrierter Ursache   2602 ms
+  OK    vergleich › Rückstau je Zufahrt: stehende Reihe ab Haltelinie je Sekunde gemessen, Kennzahl = Höchstwert im Fenster   1259 ms
+  OK    vergleich › Reproduzierbarkeit: derselbe Vergleich ein zweites Mal ergibt dieselben Werte; Datei enthält beide Läufe und Vorzeichen   2813 ms
+  OK    vergleich › Nicht vergleichbare Läufe werden mit Grund abgewiesen (Startwert, Ausgangslage, gemischte Steuerung)    467 ms
+  OK    vergleich › S15-Abnahme: manueller Lauf über die Steuerung (Vergleichslauf, bis Messende) = automatischer Lauf   1502 ms
+  OK    vergleich › Kontrolltest: Ablauftempo und Wiedergabe ändern bei gleicher simulierter Dauer nichts am fachlichen Stand   2527 ms
+  OK    vergleich › Vorbereitete Zufallsversuche: gleiche Straße und Zeit ergeben in beiden Läufen denselben Versuchswert    854 ms
+  OK    vergleich › Zeitreihen: Strecke und aktive Zeit je Sekunde; Geschwindigkeitskennzahl daraus nachrechenbar      4 ms
+  OK    vergleich › Aktive Fahrzeugzeit: Halt an einer Haltestelle zählt nicht, die Fahrt dorthin schon     70 ms
+  OK    vergleich › Diagramm: Blockmittel und Blockhöchstwert – eine kurze Spitze geht beim Verdichten nicht verloren      2 ms
+  OK    vergleich › Vergleichsansicht: absolute Werte beider Läufe, signierte Differenz, Fälle, Hinweis und überlagerte Zeitreihen   1509 ms
+  OK    ui › Interpolation zwischen Subschritt-Lagen                                          1 ms
+  OK    ui › Im Tick angekommenes Fahrzeug verschwindet nach seiner letzten Lage              0 ms
+  OK    ui › Zeichnen beider Ansichten ohne Fenster; Auswahl bleibt beim Wechsel erhalten     48 ms
+  OK    ui › Klick auf ein Fahrzeug trifft dessen ID; freier Grund hebt die Auswahl auf      18 ms
+  OK    ui › Kamera: Zoom um den Mauszeiger hält den Weltpunkt fest                           0 ms
+  OK    ui › Detailtext nennt ID, Route und Grund als Text                                    2 ms
+  OK    ui › M5: Stau, Stauprüfung und Umleitung erscheinen als Text in Karte, Details und Kennzahlen    185 ms
+  OK    ui › S09: Kreuzungsdetails nennen Modus, Begründung, Nachfrage und Sensoren; Analyseansicht zeichnet Sensoren    135 ms
+  OK    ui › S10: Ereignisliste, Karte, Details und Kennzahlen nennen Ursache, Wirkung und Stand     18 ms
+  OK    ui › S11: Blaulicht auf der Karte, Einsatzzeile im Detail, Platzmachen sichtbar, Einsatzkennzahlen     48 ms
+  OK    ui › S12: Linienbus mit Linie und Besetzung, Haltestellen, Übergänge und Fußgänger in Karte und Details    242 ms
+  OK    ui › S13-Abnahme: Detail- und Analyseansicht zeigen dieselbe ausgewählte Fahrzeug-ID, Zoom und Mittelpunkt bleiben     77 ms
+  OK    ui › S13: Editor in der Karte – Klickfolge baut eine Kurve mit Längenvorschau; neue Revision behält den Ausschnitt     28 ms
+  OK    ui › S10: Wetter und Tageslicht verändern nur die Darstellung; Kopfzeile nennt Sicht und Helligkeit     41 ms
+  OK    ui › M4: Detailtext zeigt Standort, Fahrtenplan und manuelle Fahrt getrennt gekennzeichnet      6 ms
+  OK    ui › M4: Ortsbeschriftung nennt Art und Belegung begrenzter Parkplätze               31 ms
+  OK    ui › Alle zehn Fahrzeugtypen lassen sich zeichnen                                     4 ms
+  OK    ui › Menü „Datei“ bietet Stand, Karte und Ergebnis zum Speichern und Öffnen an       15 ms
+  OK    ui › Ergebnisansicht: Kopf mit Karte und Fenster, Tabelle aller Kennzahlen, „keine Daten“, Zeitreihe zeichnet    144 ms
+  OK    ui › Laufeinstellungen: Straßenlimit abschaltbar – dann gilt nur das Fahrzeuglimit, eingeschaltet das Straßenlimit      7 ms
+  OK    ui › Laufeinstellungen (S16): Stand- und Zeitabstand einstellbar, Wetter manuell oder mit automatischem Zufallswechsel    604 ms
+  OK    ui › Unter Last: Voreinstellung „Genauigkeit“ rechnet alle fälligen Ticks nach; „Darstellung bevorzugen“ höchstens 5, Rest verworfen      1 ms
+  OK    dokumentation › Nur Standardbibliothek: alle Importe im Produktivcode stammen aus java.*, javax.* oder dem eigenen Paket     59 ms
+  OK    dokumentation › MVC: Modellpakete (alles außer ui und app) verwenden weder Swing/AWT noch die Oberfläche     30 ms
+  OK    dokumentation › IDE-Projekt ohne Maven/Gradle; Build-Skript kompiliert standardmäßig mit --release 27      2 ms
+  OK    dokumentation › Bezifferte Vorgaben stehen so im Code: Subschritte 10, Start 06:00, Abstand 2 m / 2 s, Hörweite 300 m, Grün 40/20 s, Gelb 3 s, Alles-Rot 2 s, adaptiv 15–50 s, Stau 3/30 s/5 km/h, Flotte 15–50, Bildtakt 33 ms      0 ms
+  OK    dokumentation › Vollständigkeitsabgleich: Interviewpunkte 01–100, Frage 101 und Katalog A–H haben je eine Zeile mit Stand und gültigem Nachweis     56 ms
+  OK    dokumentation › Dateiformat nennt jeden Bedienbefehl, der in Zustandsdateien stehen kann      0 ms
+  OK    dokumentation › Versuchsplan und Ergebnisdateien: Programmstand, Ausgangslage und Differenzen passen zum Code; Startwert 42 nachgerechnet gleich   4098 ms
+  OK    dokumentation › Fortschrittsübersicht nennt den tatsächlichen Teststand (Zahl der registrierten Fälle)      0 ms
+
+291 bestanden, 0 gescheitert (66.1 s)
+== Build erfolgreich ==
+exit 0
+
+== Teststarter in weiteren Gebietsschemata (LC_ALL=C.UTF-8 wie in build.sh)
+== en_US
+291 bestanden, 0 gescheitert (68.5 s)
+== fr_FR
+291 bestanden, 0 gescheitert (66,9 s)
+
+== Fensterstart: java -cp build/main de.verkehrssimulation.app.Main (Xvfb, nach 8 s beendet)
+Status 124 = Fenster lief bis zum Abbruch, keine Ausnahme
+
+== java -cp build/main de.verkehrssimulation.app.Main --headless 120
+Szenario einstieg-m3, 120 s simuliert in 0.34 s Rechenzeit, Uhrzeit 06:02:00
+Flotte 15, unterwegs 0, geparkt 15, Fahrten: 15 abgeschlossen, 0 nicht angetreten, 0 abgebrochen, 0 warten auf Parkplatz
+Ø Fahrzeit: 0:38, Ø Wartezeit: 0,0 s
+Wetter: trocken und klar (manuell): Tempo × 1,00, Bremsen × 1,00, Sicht 150 m; Kontakte (Kollisionen): 0
+Unfälle: Kollision 0, Zufall 0 (4 Versuche), vorgegeben 0; Pannen 0; unterbrochene Fahrten 0; Umleitungen wegen Sperrung 0

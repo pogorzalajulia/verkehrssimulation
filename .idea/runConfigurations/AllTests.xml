@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="AllTests" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="de.verkehrssimulation.tests.AllTests" />
+    <module name="verkehrssimulation" />
+    <option name="VM_PARAMETERS" value="-ea -Djava.awt.headless=true -Dstdout.encoding=UTF-8" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

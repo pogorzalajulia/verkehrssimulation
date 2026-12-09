@@ -1,0 +1,122 @@
+{
+  "kind": "map",
+  "schemaVersion": 1,
+  "id": "einstieg-m3",
+  "name": "Einstiegskarte (eine Kreuzung)",
+  "revision": 1,
+  "autoMovements": true,
+  "junctions": [
+    {"id": "K", "name": "Kreuzung K", "xM": 160, "yM": 120, "control": "RIGHT_BEFORE_LEFT"},
+    {"id": "W", "name": "West", "xM": 0, "yM": 120, "control": "NONE"},
+    {"id": "O", "name": "Ost", "xM": 320, "yM": 120, "control": "NONE"},
+    {"id": "N", "name": "Nord", "xM": 160, "yM": 0, "control": "NONE"},
+    {"id": "S", "name": "Süd", "xM": 160, "yM": 240, "control": "NONE"}
+  ],
+  "edges": [
+    {"id": "W-K", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "W", "to": "K"},
+    {"id": "K-W", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "K", "to": "W"},
+    {"id": "O-K", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "O", "to": "K"},
+    {"id": "K-O", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "K", "to": "O"},
+    {"id": "N-K", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "N", "to": "K"},
+    {"id": "K-N", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "K", "to": "N"},
+    {"id": "S-K", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "S", "to": "K"},
+    {"id": "K-S", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "K", "to": "S"}
+  ],
+  "lanes": [
+    {
+      "id": "W-K-0",
+      "edgeId": "W-K",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "K-W-0",
+      "edgeId": "K-W",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "O-K-0",
+      "edgeId": "O-K",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "K-O-0",
+      "edgeId": "K-O",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "N-K-0",
+      "edgeId": "N-K",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "K-N-0",
+      "edgeId": "K-N",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "S-K-0",
+      "edgeId": "S-K",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "K-S-0",
+      "edgeId": "K-S",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    }
+  ],
+  "movements": [],
+  "destinations": [
+    {
+      "id": "ziel-W",
+      "name": "Ziel West",
+      "kind": "DESTINATION",
+      "accessJunction": "W",
+      "xM": -8,
+      "yM": 120,
+      "capacity": 0
+    },
+    {
+      "id": "ziel-O",
+      "name": "Ziel Ost",
+      "kind": "DESTINATION",
+      "accessJunction": "O",
+      "xM": 328,
+      "yM": 120,
+      "capacity": 0
+    },
+    {
+      "id": "ziel-N",
+      "name": "Ziel Nord",
+      "kind": "DESTINATION",
+      "accessJunction": "N",
+      "xM": 160,
+      "yM": -8,
+      "capacity": 0
+    },
+    {
+      "id": "ziel-S",
+      "name": "Ziel Süd",
+      "kind": "DESTINATION",
+      "accessJunction": "S",
+      "xM": 160,
+      "yM": 248,
+      "capacity": 0
+    }
+  ]
+}

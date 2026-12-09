@@ -1,0 +1,18 @@
+Java 27.0.1.1 (OpenJDK 64-Bit Server VM, 27.0.1.1+4-1-26.10.1-Ubuntu)
+
+=== Codebeispiel 1: Entscheidung vor der Haltelinie (Hauptachse, Startwert 42, fest) ===
+Szenario geladen: Vergleich Hauptachse und Nebenstraße · Startwert 42 · Ampeln fest (vergleich-hauptachse-42), Tick 0, 06:00:00
+  Tick 530: V5 50.0 km/h, Grund: 
+  Bild s17_1_vor_gelb.png
+  Tick 531: Hauptrichtung Gelb (noch 3 s); V5: wartet vor Ampel A3, Hauptrichtung gelb (Hauptrichtung Gelb (noch 3 s))
+  Bild s17_1_gelb_haelt.png
+  Tick 671: Hauptrichtung Gelb (noch 3 s); V11 50.0 km/h auf A4-A3-0, Grund: keiner (fährt durch)
+  Bild s17_1_gelb_durchfahrt.png
+
+=== Codebeispiel 2: Auswahl der nächsten adaptiven Phase (Hauptachse, Startwert 42, adaptiv) ===
+Szenario geladen: Vergleich Hauptachse und Nebenstraße · Startwert 42 · Ampeln adaptiv (vergleich-hauptachse-42), Tick 0, 06:00:00
+  Tick 834: verlängert: Hauptrichtung (Q=0, A=1, W=0 s → Rang 1,0) ≥ Nebenrichtung (Q=0, A=1, W=0 s → Rang 1,0) (höchstens bis 50 s)
+  Bild s17_2_gleichstand.png
+  Tick 835: Wechsel: Nebenrichtung (Q=0, A=1, W=1 s → Rang 1,1) > Hauptrichtung (Q=0, A=1, W=0 s → Rang 1,0)
+  Bild s17_2_wechsel.png
+ENDE

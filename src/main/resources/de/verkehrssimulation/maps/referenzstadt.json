@@ -1,0 +1,813 @@
+{
+  "kind": "map",
+  "schemaVersion": 1,
+  "id": "referenzstadt",
+  "name": "Referenzstadt",
+  "revision": 1,
+  "autoMovements": true,
+  "junctions": [
+    {"id": "A1", "name": "Einfahrt West", "xM": 0, "yM": 300, "control": "NONE"},
+    {"id": "A2", "name": "Einmündung A2", "xM": 200, "yM": 300, "control": "PRIORITY_SIGNS"},
+    {"id": "A3", "name": "Zentrum West", "xM": 400, "yM": 300, "control": "TRAFFIC_LIGHT"},
+    {"id": "A4", "name": "Zentrum Ost", "xM": 600, "yM": 300, "control": "TRAFFIC_LIGHT"},
+    {"id": "RW", "name": "Kreisel West", "xM": 830, "yM": 300, "control": "ROUNDABOUT"},
+    {"id": "RN", "name": "Kreisel Nord", "xM": 850, "yM": 280, "control": "ROUNDABOUT"},
+    {"id": "RO", "name": "Kreisel Ost", "xM": 870, "yM": 300, "control": "ROUNDABOUT"},
+    {"id": "RS", "name": "Kreisel Süd", "xM": 850, "yM": 320, "control": "ROUNDABOUT"},
+    {"id": "A6", "name": "Einfahrt Ost", "xM": 1020, "yM": 300, "control": "NONE"},
+    {"id": "B1", "name": "Birkenplatz", "xM": 200, "yM": 120, "control": "RIGHT_BEFORE_LEFT"},
+    {"id": "B2", "name": "Lindenkreuz", "xM": 400, "yM": 120, "control": "STOP_SIGNS"},
+    {"id": "B3", "name": "Nordring", "xM": 600, "yM": 120, "control": "PRIORITY_SIGNS"},
+    {"id": "W1", "name": "Birkenweg", "xM": 60, "yM": 120, "control": "NONE"},
+    {"id": "W3", "name": "Ahornweg", "xM": 200, "yM": 20, "control": "NONE", "radiusM": 0},
+    {"id": "W2", "name": "Lindenstraße", "xM": 400, "yM": 20, "control": "NONE", "radiusM": 0},
+    {"id": "H1", "name": "Wachenhof", "xM": 600, "yM": 20, "control": "NONE"},
+    {"id": "G1", "name": "Gewerbepark", "xM": 850, "yM": 100, "control": "NONE"},
+    {"id": "S1", "name": "Betriebshof", "xM": 850, "yM": 520, "control": "NONE"},
+    {"id": "C0", "name": "Büroviertel", "xM": 250, "yM": 480, "control": "NONE"},
+    {"id": "C1", "name": "Südplatz", "xM": 400, "yM": 480, "control": "PRIORITY_SIGNS"},
+    {"id": "Z", "name": "Markt", "xM": 500, "yM": 480, "control": "PRIORITY_SIGNS"},
+    {"id": "C2", "name": "Südost", "xM": 600, "yM": 480, "control": "PRIORITY_SIGNS"},
+    {"id": "P1", "name": "Parkplatz Süd", "xM": 500, "yM": 600, "control": "NONE"},
+    {"id": "T1", "name": "Tankstelle", "xM": 600, "yM": 600, "control": "NONE"},
+    {"id": "GW", "name": "Gleis West", "xM": 300, "yM": 660, "control": "NONE"},
+    {"id": "GO", "name": "Gleis Ost", "xM": 700, "yM": 660, "control": "NONE"},
+    {"id": "GK", "name": "Wendeschleife Nord", "xM": 780, "yM": 625, "control": "NONE"},
+    {"id": "GL", "name": "Wendeschleife Süd", "xM": 780, "yM": 695, "control": "NONE"},
+    {"id": "FRH", "name": "Rathaus", "xM": 500, "yM": 250, "control": "NONE", "radiusM": 0},
+    {"id": "FZN", "name": "Zentrum Nordseite", "xM": 500, "yM": 292, "control": "NONE", "radiusM": 0},
+    {"id": "FZS", "name": "Zentrum Südseite", "xM": 500, "yM": 308, "control": "NONE", "radiusM": 0},
+    {"id": "FHZ", "name": "Wartebereich Zentrum", "xM": 532, "yM": 313, "control": "NONE", "radiusM": 0},
+    {"id": "FMW", "name": "Marktweg", "xM": 550, "yM": 420, "control": "NONE", "radiusM": 0},
+    {"id": "FMP", "name": "Marktplatz", "xM": 522, "yM": 452, "control": "NONE", "radiusM": 0},
+    {"id": "FMN", "name": "Markt Nordseite", "xM": 550, "yM": 476.5, "control": "NONE", "radiusM": 0},
+    {"id": "FMS", "name": "Markt Südseite", "xM": 550, "yM": 483.5, "control": "NONE", "radiusM": 0},
+    {"id": "FSP", "name": "Südpark", "xM": 550, "yM": 645, "control": "NONE", "radiusM": 0}
+  ],
+  "edges": [
+    {"id": "A1-A2", "kind": "ROAD", "roadClass": "MAIN", "from": "A1", "to": "A2"},
+    {"id": "A2-A1", "kind": "ROAD", "roadClass": "MAIN", "from": "A2", "to": "A1"},
+    {"id": "A2-A3", "kind": "ROAD", "roadClass": "MAIN", "from": "A2", "to": "A3"},
+    {"id": "A3-A2", "kind": "ROAD", "roadClass": "MAIN", "from": "A3", "to": "A2"},
+    {"id": "A3-A4", "kind": "ROAD", "roadClass": "MAIN", "from": "A3", "to": "A4"},
+    {"id": "A4-A3", "kind": "ROAD", "roadClass": "MAIN", "from": "A4", "to": "A3"},
+    {"id": "A4-RW", "kind": "ROAD", "roadClass": "MAIN", "from": "A4", "to": "RW"},
+    {"id": "RW-A4", "kind": "ROAD", "roadClass": "MAIN", "from": "RW", "to": "A4"},
+    {"id": "RO-A6", "kind": "ROAD", "roadClass": "MAIN", "from": "RO", "to": "A6"},
+    {"id": "A6-RO", "kind": "ROAD", "roadClass": "MAIN", "from": "A6", "to": "RO"},
+    {
+      "id": "RW-RS",
+      "kind": "ROAD",
+      "roadClass": "COLLECTOR",
+      "name": "Kreisverkehr",
+      "from": "RW",
+      "to": "RS",
+      "polylineM": [
+        [830, 300],
+        [830.384294, 303.901806],
+        [831.522409, 307.653669],
+        [833.370608, 311.111405],
+        [835.857864, 314.142136],
+        [838.888595, 316.629392],
+        [842.346331, 318.477591],
+        [846.098194, 319.615706],
+        [850, 320]
+      ],
+      "speedLimitKmh": 30
+    },
+    {
+      "id": "RS-RO",
+      "kind": "ROAD",
+      "roadClass": "COLLECTOR",
+      "name": "Kreisverkehr",
+      "from": "RS",
+      "to": "RO",
+      "polylineM": [
+        [850, 320],
+        [853.901806, 319.615706],
+        [857.653669, 318.477591],
+        [861.111405, 316.629392],
+        [864.142136, 314.142136],
+        [866.629392, 311.111405],
+        [868.477591, 307.653669],
+        [869.615706, 303.901806],
+        [870, 300]
+      ],
+      "speedLimitKmh": 30
+    },
+    {
+      "id": "RO-RN",
+      "kind": "ROAD",
+      "roadClass": "COLLECTOR",
+      "name": "Kreisverkehr",
+      "from": "RO",
+      "to": "RN",
+      "polylineM": [
+        [870, 300],
+        [869.615706, 296.098194],
+        [868.477591, 292.346331],
+        [866.629392, 288.888595],
+        [864.142136, 285.857864],
+        [861.111405, 283.370608],
+        [857.653669, 281.522409],
+        [853.901806, 280.384294],
+        [850, 280]
+      ],
+      "speedLimitKmh": 30
+    },
+    {
+      "id": "RN-RW",
+      "kind": "ROAD",
+      "roadClass": "COLLECTOR",
+      "name": "Kreisverkehr",
+      "from": "RN",
+      "to": "RW",
+      "polylineM": [
+        [850, 280],
+        [846.098194, 280.384294],
+        [842.346331, 281.522409],
+        [838.888595, 283.370608],
+        [835.857864, 285.857864],
+        [833.370608, 288.888595],
+        [831.522409, 292.346331],
+        [830.384294, 296.098194],
+        [830, 300]
+      ],
+      "speedLimitKmh": 30
+    },
+    {"id": "RN-G1", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "RN", "to": "G1"},
+    {"id": "G1-RN", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "G1", "to": "RN"},
+    {"id": "RS-S1", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "RS", "to": "S1"},
+    {"id": "S1-RS", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "S1", "to": "RS"},
+    {"id": "A2-B1", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "A2", "to": "B1"},
+    {"id": "B1-A2", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B1", "to": "A2"},
+    {"id": "B1-B2", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B1", "to": "B2"},
+    {"id": "B2-B1", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B2", "to": "B1"},
+    {"id": "B2-B3", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B2", "to": "B3"},
+    {"id": "B3-B2", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B3", "to": "B2"},
+    {"id": "A3-B2", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "A3", "to": "B2"},
+    {"id": "B2-A3", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B2", "to": "A3"},
+    {"id": "A4-B3", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "A4", "to": "B3"},
+    {"id": "B3-A4", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "B3", "to": "A4"},
+    {"id": "A3-C1", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "A3", "to": "C1"},
+    {"id": "C1-A3", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "C1", "to": "A3"},
+    {"id": "A4-C2", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "A4", "to": "C2"},
+    {"id": "C2-A4", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "C2", "to": "A4"},
+    {"id": "C1-Z", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "C1", "to": "Z"},
+    {"id": "Z-C1", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "Z", "to": "C1"},
+    {"id": "Z-C2", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "Z", "to": "C2"},
+    {"id": "C2-Z", "kind": "ROAD", "roadClass": "COLLECTOR", "from": "C2", "to": "Z"},
+    {"id": "W1-B1", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "W1", "to": "B1"},
+    {"id": "B1-W1", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "B1", "to": "W1"},
+    {"id": "W3-B1", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "W3", "to": "B1"},
+    {"id": "B1-W3", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "B1", "to": "W3"},
+    {"id": "W2-B2", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "W2", "to": "B2"},
+    {"id": "B2-W2", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "B2", "to": "W2"},
+    {"id": "H1-B3", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "H1", "to": "B3"},
+    {"id": "B3-H1", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "B3", "to": "H1"},
+    {"id": "C0-C1", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "C0", "to": "C1"},
+    {"id": "C1-C0", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "C1", "to": "C0"},
+    {"id": "P1-Z", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "P1", "to": "Z"},
+    {"id": "Z-P1", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "Z", "to": "P1"},
+    {"id": "T1-C2", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "T1", "to": "C2"},
+    {"id": "C2-T1", "kind": "ROAD", "roadClass": "RESIDENTIAL", "from": "C2", "to": "T1"},
+    {"id": "GW-GO", "kind": "TRACK", "roadClass": "TRACK", "from": "GW", "to": "GO"},
+    {"id": "GO-GW", "kind": "TRACK", "roadClass": "TRACK", "from": "GO", "to": "GW"},
+    {"id": "GO-GK", "kind": "TRACK", "roadClass": "TRACK", "from": "GO", "to": "GK"},
+    {"id": "GK-GL", "kind": "TRACK", "roadClass": "TRACK", "from": "GK", "to": "GL"},
+    {"id": "GL-GO", "kind": "TRACK", "roadClass": "TRACK", "from": "GL", "to": "GO"},
+    {
+      "id": "rad-W3-W2",
+      "kind": "BIKE_PATH",
+      "roadClass": "BIKE_PATH",
+      "name": "Radweg Nordallee",
+      "from": "W3",
+      "to": "W2",
+      "polylineM": [[200, 20], [215, 6], [385, 6], [400, 20]]
+    },
+    {
+      "id": "rad-W2-W3",
+      "kind": "BIKE_PATH",
+      "roadClass": "BIKE_PATH",
+      "name": "Radweg Nordallee",
+      "from": "W2",
+      "to": "W3",
+      "polylineM": [[400, 20], [385, 6], [215, 6], [200, 20]]
+    },
+    {"id": "FRH-FZN", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FRH", "to": "FZN"},
+    {"id": "FZN-FRH", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FZN", "to": "FRH"},
+    {"id": "FZN-FZS", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FZN", "to": "FZS"},
+    {"id": "FZS-FZN", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FZS", "to": "FZN"},
+    {"id": "FZS-FHZ", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FZS", "to": "FHZ"},
+    {"id": "FHZ-FZS", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FHZ", "to": "FZS"},
+    {"id": "FZS-FMW", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FZS", "to": "FMW"},
+    {"id": "FMW-FZS", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMW", "to": "FZS"},
+    {"id": "FMW-FMP", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMW", "to": "FMP"},
+    {"id": "FMP-FMW", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMP", "to": "FMW"},
+    {"id": "FMW-FMN", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMW", "to": "FMN"},
+    {"id": "FMN-FMW", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMN", "to": "FMW"},
+    {"id": "FMN-FMS", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMN", "to": "FMS"},
+    {"id": "FMS-FMN", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMS", "to": "FMN"},
+    {"id": "FMS-FSP", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FMS", "to": "FSP"},
+    {"id": "FSP-FMS", "kind": "FOOT_PATH", "roadClass": "FOOT_PATH", "from": "FSP", "to": "FMS"}
+  ],
+  "lanes": [
+    {
+      "id": "A1-A2-0",
+      "edgeId": "A1-A2",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A2-A1-0",
+      "edgeId": "A2-A1",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A2-A3-0",
+      "edgeId": "A2-A3",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A3-A2-0",
+      "edgeId": "A3-A2",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A3-A4-0",
+      "edgeId": "A3-A4",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A3-A4-1",
+      "edgeId": "A3-A4",
+      "index": 1,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A4-A3-0",
+      "edgeId": "A4-A3",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A4-A3-1",
+      "edgeId": "A4-A3",
+      "index": 1,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A4-RW-0",
+      "edgeId": "A4-RW",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RW-A4-0",
+      "edgeId": "RW-A4",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RO-A6-0",
+      "edgeId": "RO-A6",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A6-RO-0",
+      "edgeId": "A6-RO",
+      "index": 0,
+      "widthM": 3.5,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RW-RS-0",
+      "edgeId": "RW-RS",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RS-RO-0",
+      "edgeId": "RS-RO",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RO-RN-0",
+      "edgeId": "RO-RN",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RN-RW-0",
+      "edgeId": "RN-RW",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RN-G1-0",
+      "edgeId": "RN-G1",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "G1-RN-0",
+      "edgeId": "G1-RN",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "RS-S1-0",
+      "edgeId": "RS-S1",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "S1-RS-0",
+      "edgeId": "S1-RS",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A2-B1-0",
+      "edgeId": "A2-B1",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B1-A2-0",
+      "edgeId": "B1-A2",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B1-B2-0",
+      "edgeId": "B1-B2",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B2-B1-0",
+      "edgeId": "B2-B1",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B2-B3-0",
+      "edgeId": "B2-B3",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B3-B2-0",
+      "edgeId": "B3-B2",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A3-B2-0",
+      "edgeId": "A3-B2",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B2-A3-0",
+      "edgeId": "B2-A3",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A4-B3-0",
+      "edgeId": "A4-B3",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B3-A4-0",
+      "edgeId": "B3-A4",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A3-C1-0",
+      "edgeId": "A3-C1",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "C1-A3-0",
+      "edgeId": "C1-A3",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "A4-C2-0",
+      "edgeId": "A4-C2",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "C2-A4-0",
+      "edgeId": "C2-A4",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "C1-Z-0",
+      "edgeId": "C1-Z",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "Z-C1-0",
+      "edgeId": "Z-C1",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "Z-C2-0",
+      "edgeId": "Z-C2",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "C2-Z-0",
+      "edgeId": "C2-Z",
+      "index": 0,
+      "widthM": 3.25,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "W1-B1-0",
+      "edgeId": "W1-B1",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B1-W1-0",
+      "edgeId": "B1-W1",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "W3-B1-0",
+      "edgeId": "W3-B1",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B1-W3-0",
+      "edgeId": "B1-W3",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "W2-B2-0",
+      "edgeId": "W2-B2",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B2-W2-0",
+      "edgeId": "B2-W2",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "H1-B3-0",
+      "edgeId": "H1-B3",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "B3-H1-0",
+      "edgeId": "B3-H1",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "C0-C1-0",
+      "edgeId": "C0-C1",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "C1-C0-0",
+      "edgeId": "C1-C0",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "P1-Z-0",
+      "edgeId": "P1-Z",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "Z-P1-0",
+      "edgeId": "Z-P1",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "T1-C2-0",
+      "edgeId": "T1-C2",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {
+      "id": "C2-T1-0",
+      "edgeId": "C2-T1",
+      "index": 0,
+      "widthM": 3,
+      "allowedTypes": ["CAR", "TRUCK", "BUS", "BICYCLE"]
+    },
+    {"id": "GW-GO-0", "edgeId": "GW-GO", "index": 0, "widthM": 2.6, "allowedTypes": ["TRAM"]},
+    {"id": "GO-GW-0", "edgeId": "GO-GW", "index": 0, "widthM": 2.6, "allowedTypes": ["TRAM"]},
+    {"id": "GO-GK-0", "edgeId": "GO-GK", "index": 0, "widthM": 2.6, "allowedTypes": ["TRAM"]},
+    {"id": "GK-GL-0", "edgeId": "GK-GL", "index": 0, "widthM": 2.6, "allowedTypes": ["TRAM"]},
+    {"id": "GL-GO-0", "edgeId": "GL-GO", "index": 0, "widthM": 2.6, "allowedTypes": ["TRAM"]},
+    {"id": "rad-W3-W2-0", "edgeId": "rad-W3-W2", "index": 0, "widthM": 1.8, "allowedTypes": ["BICYCLE"]},
+    {"id": "rad-W2-W3-0", "edgeId": "rad-W2-W3", "index": 0, "widthM": 1.8, "allowedTypes": ["BICYCLE"]},
+    {"id": "FRH-FZN-0", "edgeId": "FRH-FZN", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FZN-FRH-0", "edgeId": "FZN-FRH", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FZN-FZS-0", "edgeId": "FZN-FZS", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FZS-FZN-0", "edgeId": "FZS-FZN", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FZS-FHZ-0", "edgeId": "FZS-FHZ", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FHZ-FZS-0", "edgeId": "FHZ-FZS", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FZS-FMW-0", "edgeId": "FZS-FMW", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMW-FZS-0", "edgeId": "FMW-FZS", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMW-FMP-0", "edgeId": "FMW-FMP", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMP-FMW-0", "edgeId": "FMP-FMW", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMW-FMN-0", "edgeId": "FMW-FMN", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMN-FMW-0", "edgeId": "FMN-FMW", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMN-FMS-0", "edgeId": "FMN-FMS", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMS-FMN-0", "edgeId": "FMS-FMN", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FMS-FSP-0", "edgeId": "FMS-FSP", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]},
+    {"id": "FSP-FMS-0", "edgeId": "FSP-FMS", "index": 0, "widthM": 2, "allowedTypes": ["PEDESTRIAN"]}
+  ],
+  "movements": [],
+  "destinations": [
+    {
+      "id": "einfahrt-west",
+      "name": "Einfahrt West",
+      "kind": "DESTINATION",
+      "accessJunction": "A1",
+      "xM": -12,
+      "yM": 300,
+      "capacity": 0
+    },
+    {
+      "id": "einfahrt-ost",
+      "name": "Einfahrt Ost",
+      "kind": "DESTINATION",
+      "accessJunction": "A6",
+      "xM": 1032,
+      "yM": 300,
+      "capacity": 0
+    },
+    {
+      "id": "wohnhof-birkenweg",
+      "name": "Wohnhof Birkenweg",
+      "kind": "HOME",
+      "accessJunction": "W1",
+      "xM": 44,
+      "yM": 120,
+      "capacity": 18
+    },
+    {
+      "id": "wohnhof-ahornweg",
+      "name": "Wohnhof Ahornweg",
+      "kind": "HOME",
+      "accessJunction": "W3",
+      "xM": 200,
+      "yM": 4,
+      "capacity": 18
+    },
+    {
+      "id": "wohnhof-lindenstrasse",
+      "name": "Wohnhof Lindenstraße",
+      "kind": "HOME",
+      "accessJunction": "W2",
+      "xM": 400,
+      "yM": 4,
+      "capacity": 18
+    },
+    {
+      "id": "buero-zentrum",
+      "name": "Büroviertel",
+      "kind": "WORK",
+      "accessJunction": "C0",
+      "xM": 234,
+      "yM": 480,
+      "capacity": 12
+    },
+    {
+      "id": "gewerbepark-nord",
+      "name": "Gewerbepark Nord",
+      "kind": "WORK",
+      "accessJunction": "G1",
+      "xM": 850,
+      "yM": 84,
+      "capacity": 12
+    },
+    {
+      "id": "markt-zentrum",
+      "name": "Markt",
+      "kind": "SHOP",
+      "accessJunction": "Z",
+      "xM": 500,
+      "yM": 464,
+      "capacity": 6
+    },
+    {
+      "id": "ersatzparkplatz",
+      "name": "Ersatzparkplatz",
+      "kind": "PARKING",
+      "accessJunction": "P1",
+      "xM": 500,
+      "yM": 616,
+      "capacity": 4
+    },
+    {
+      "id": "tankstelle",
+      "name": "Tankstelle",
+      "kind": "FUEL",
+      "accessJunction": "T1",
+      "xM": 600,
+      "yM": 616,
+      "capacity": 0
+    },
+    {
+      "id": "betriebshof",
+      "name": "Betriebshof",
+      "kind": "DEPOT",
+      "accessJunction": "S1",
+      "xM": 835,
+      "yM": 536,
+      "capacity": 0
+    },
+    {
+      "id": "feuerwache",
+      "name": "Feuerwache",
+      "kind": "FIRE_STATION",
+      "accessJunction": "S1",
+      "xM": 868,
+      "yM": 536,
+      "capacity": 0
+    },
+    {
+      "id": "polizeiwache",
+      "name": "Polizeiwache",
+      "kind": "POLICE_STATION",
+      "accessJunction": "H1",
+      "xM": 618,
+      "yM": 20,
+      "capacity": 0
+    },
+    {
+      "id": "rettungswache",
+      "name": "Rettungswache",
+      "kind": "RESCUE_STATION",
+      "accessJunction": "H1",
+      "xM": 582,
+      "yM": 20,
+      "capacity": 0
+    },
+    {
+      "id": "strassenbahn-depot",
+      "name": "Straßenbahndepot",
+      "kind": "DEPOT",
+      "accessJunction": "GW",
+      "xM": 284,
+      "yM": 660,
+      "capacity": 0
+    },
+    {
+      "id": "busbahnhof-suedplatz",
+      "name": "Busbahnhof Südplatz",
+      "kind": "TERMINUS",
+      "accessJunction": "C1",
+      "xM": 400,
+      "yM": 500,
+      "capacity": 0
+    }
+  ],
+  "stops": [
+    {"id": "h-zentrum", "name": "Zentrum", "roadId": "A3-A4", "positionM": 120, "mode": "BUS"},
+    {"id": "h-suedost", "name": "Südost", "roadId": "A4-C2", "positionM": 100, "mode": "BUS"},
+    {"id": "h-markt", "name": "Markt", "roadId": "C2-Z", "positionM": 60, "mode": "BUS"},
+    {
+      "id": "t-parkstrasse-ost",
+      "name": "Parkstraße (stadtauswärts)",
+      "roadId": "GW-GO",
+      "positionM": 200,
+      "mode": "TRAM"
+    },
+    {
+      "id": "t-wendeschleife",
+      "name": "Wendeschleife Ost",
+      "roadId": "GK-GL",
+      "positionM": 50,
+      "mode": "TRAM"
+    },
+    {
+      "id": "t-parkstrasse-west",
+      "name": "Parkstraße (stadteinwärts)",
+      "roadId": "GO-GW",
+      "positionM": 160,
+      "mode": "TRAM"
+    }
+  ],
+  "lines": [
+    {
+      "id": "1",
+      "name": "Ring Südplatz",
+      "mode": "BUS",
+      "terminusPlaceId": "busbahnhof-suedplatz",
+      "roadIds": ["C1-A3", "A3-A4", "A4-C2", "C2-Z", "Z-C1"],
+      "stops": [
+        {"stopId": "h-zentrum", "alightShare": 0.5, "arrivalIntervalS": 30},
+        {"stopId": "h-suedost", "alightShare": 0.25, "arrivalIntervalS": 60},
+        {"stopId": "h-markt", "alightShare": 0.5, "arrivalIntervalS": 30}
+      ],
+      "headwayS": 600,
+      "firstDepartureS": 60,
+      "terminusIntervalS": 60
+    },
+    {
+      "id": "T",
+      "name": "Parkstraße – Wendeschleife",
+      "mode": "TRAM",
+      "terminusPlaceId": "strassenbahn-depot",
+      "roadIds": ["GW-GO", "GO-GK", "GK-GL", "GL-GO", "GO-GW"],
+      "stops": [
+        {"stopId": "t-parkstrasse-ost", "alightShare": 0.3, "arrivalIntervalS": 60},
+        {"stopId": "t-wendeschleife", "alightShare": 0.6, "arrivalIntervalS": 0},
+        {"stopId": "t-parkstrasse-west", "alightShare": 0.5, "arrivalIntervalS": 60}
+      ],
+      "headwayS": 900,
+      "firstDepartureS": 120,
+      "terminusIntervalS": 60
+    }
+  ],
+  "crossings": [
+    {"id": "ampel-zentrum", "name": "Fußgängerampel Zentrum", "type": "SIGNAL", "footRoadId": "FZN-FZS"},
+    {"id": "zebra-markt", "name": "Zebrastreifen Markt", "type": "ZEBRA", "footRoadId": "FMN-FMS"}
+  ],
+  "bikeConnections": ["W2", "W3"]
+}

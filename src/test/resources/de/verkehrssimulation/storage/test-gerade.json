@@ -1,0 +1,26 @@
+{
+  "kind": "map",
+  "schemaVersion": 1,
+  "id": "test-gerade",
+  "junctions": [
+    {"id": "A", "xM": 0, "yM": 0},
+    {"id": "B", "xM": 50, "yM": 0},
+    {"id": "C", "xM": 100, "yM": 0}
+  ],
+  "edges": [
+    {"id": "AB", "kind": "ROAD", "from": "A", "to": "B",
+     "polylineM": [[0, 0], [50, 0]], "speedLimitKmh": 30},
+    {"id": "BC", "kind": "ROAD", "from": "B", "to": "C",
+     "polylineM": [[50, 0], [100, 0]], "speedLimitKmh": 30}
+  ],
+  "lanes": [
+    {"id": "AB-0", "edgeId": "AB", "index": 0, "widthM": 3, "allowedTypes": ["CAR"]},
+    {"id": "BC-0", "edgeId": "BC", "index": 0, "widthM": 3, "allowedTypes": ["CAR"]}
+  ],
+  "movements": [
+    {"id": "gerade-B", "fromLane": "AB-0", "toLane": "BC-0"}
+  ],
+  "destinations": [
+    {"id": "ziel-buero", "name": "Büro", "accessJunction": "C"}
+  ]
+}
